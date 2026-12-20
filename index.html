@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Shut Up and Squat</title>
+  <style>
+    :root {
+      --bg: #101014;
+      --surface: #1A1A20;
+      --border: #2E2E38;
+      --text: #F5F5F2;
+      --muted: #A8A8B3;
+      --accent: #D4FF3F;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      letter-spacing: -0.02em;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: var(--accent);
+    }
+    p, li {
+      color: var(--text);
+      font-size: 15px;
+      margin: 0 0 10px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      color: var(--muted);
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Privacy First · Offline Workouts</span>
+    <h1>Privacy Policy — Shut Up and Squat</h1>
+    <p class="updated">Effective date: December 20, 2026</p>
+
+    <section>
+      <h2>1. Summary</h2>
+      <p><strong>Shut Up and Squat</strong> is designed as a privacy-first, offline-first bodyweight squat habit tracker. Workouts do not require an account or sign-in. We do not run third-party advertising SDKs or sell your personal data.</p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <p>All workout logs, weekly rhythm progress, lifetime squat counts, check-ins, and trigger preferences are stored strictly on your device using local app storage. If you share a card, the app creates a temporary image and you choose a destination in Android’s share menu. A copy can remain at that destination.</p>
+    </section>
+
+    <section>
+      <h2>3. Data We Do Not Collect</h2>
+      <ul>
+        <li>We do not request your name, phone number or email address.</li>
+        <li>No GPS or precise location tracking.</li>
+        <li>No contact list access.</li>
+        <li>No third-party ad networks or cross-app behavioral tracking.</li>
+        <li>This build does not send personal data to a developer-run server.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. In-App Purchases</h2>
+      <p>Purchases and restores are disabled in this build. No payment information is requested or processed by the app. If purchases are enabled in a future release, Google Play would handle payments and we would not receive your payment card details.</p>
+    </section>
+
+    <section>
+      <h2>5. Optional Camera Form Check</h2>
+      <p>If you choose to use the optional on-device camera form check feature, camera frames are processed locally on your device in real time and are never uploaded, stored on external servers, or shared with third parties. When connected, Google ML Kit sends diagnostic data to Google — device information (manufacturer, model, OS version), app information (package name, app version), a per-installation identifier that does not uniquely identify you or your device, performance metrics, and error codes — over an encrypted HTTPS connection. Google states ML Kit does not transfer this data to third parties.</p>
+    </section>
+
+    <section>
+      <h2>6. Deleting Your Data</h2>
+      <p>You can delete all data this app stores at any time: open Android Settings, tap Apps, choose this app, open Storage, and clear app data — or uninstall the app. Both actions remove every record and setting the app keeps on your device. The app keeps no backup of your data elsewhere: Android auto backup is off for this app.</p>
+      <p>Diagnostic data collected by Google ML Kit during the optional camera form check is held by Google and is outside this app's deletion controls.</p>
+    </section>
+
+    <section>
+      <h2>7. Health &amp; Safety Disclaimer</h2>
+      <p>Shut Up and Squat is a general fitness and habit-tracking tool and is not a medical device. It does not provide medical advice, diagnosis, or treatment. Stop exercising immediately if you feel sharp pain, dizziness, or discomfort, and consult a qualified healthcare professional before beginning any exercise routine.</p>
+    </section>
+
+    <section>
+      <h2>8. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer at <a href="mailto:hello@sunwoopark.me">hello@sunwoopark.me</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Shut Up and Squat. Less thinking. More squatting.
+    </footer>
+  </main>
+</body>
+</html>
+<!--
+간소본 변경 목록 (privacy-policy-final.html 대비):
+1. §4 결제 서버 조건부 기술 3문단(Google 로그인, 세션 해시·30일 만료, 검증 토큰·레코드 보관) 전체 삭제
+   → 이 빌드의 현재 상태만 기술(구매 비활성, 결제 정보 미처리). Google 정책 링크도 제거(구매 경로 비활성).
+2. §3 목록에 "이 빌드는 개발자 서버로 개인 데이터를 보내지 않음" 항목 추가.
+3. §6의 서버 삭제 요청 경로(Train → Privacy 비활성 경로) 문단 삭제 — 간소본은 실동작만 기술.
+4. 연락처를 hello@sunwoopark.me 자리 표시로 통일(확정본과 동일 규칙). 시행일 December 20, 2026 동일.
+-->
